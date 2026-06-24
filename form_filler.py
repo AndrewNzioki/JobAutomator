@@ -4,6 +4,13 @@ import pyperclip
 import yaml
 from google import genai
 
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
+
 
 def load_profile(filepath):
     """Loads your ground truth data from YAML."""

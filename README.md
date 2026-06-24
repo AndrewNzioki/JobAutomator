@@ -40,9 +40,11 @@ project/
 ├── cover_letter_template.example.html   # Example cover letter template
 ├── .env                                 # Environment variables (git-ignored)
 ├── .env.example                         # Environment variable template
+├── system_prompt.txt                    # System prompt guidance for document personalization
 │
 ├── agent.py                             # Main application agent pipeline
 ├── form_filler.py                       # Clipboard-based application assistant
+├── test_auth.py                         # Verify Gemini API connection
 │
 ├── Applications/                        # Generated application output (git-ignored)
 └── requirements.txt                     # Python dependencies

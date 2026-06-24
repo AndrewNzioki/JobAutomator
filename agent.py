@@ -16,6 +16,13 @@ try:
 except ImportError:
     pass
 
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
+
 
 # ==========================================
 # 1. MATHEMATICAL PYDANTIC DATA STRUCTURES
