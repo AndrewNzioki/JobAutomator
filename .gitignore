@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Personal/private profile data
+my_real_profile.yaml
+master_profile.yaml
+*.private.yaml
+*.local.yaml
+
+# Generated outputs
+Applications/
+output/
+*.pdf
+
+# Generated application-specific documents
+*_CV.html
+*_Cover_Letter.html
+*.docx
+
+# Document Templates (Personal/private templates)
+cv_template.html
+cover_letter_template.html
+
+
+
+
+
+# IDE/OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,40 @@
+# Rename this file to master_profile.yaml and fill in your details
+applicant:
+  name: "John Doe"
+  title: "Software Engineer"
+  location: "Nairobi, Kenya"
+  phone: "+254700000000"
+  email: "johndoe@example.com"
+  linkedin: "https://linkedin.com/in/johndoe"
+  github: "https://github.com/johndoe"
+
+education:
+  - institution: "Example University"
+    location: "Nairobi, Kenya"
+    degree: "BSc Computer Science"
+    duration: "2019 - 2023"
+    honors: "First Class Honors"
+    relevant_coursework:
+      - "Data Structures"
+      - "Machine Learning"
+
+experience:
+  - company: "Tech Corp"
+    title: "Junior Developer"
+    location: "Nairobi, Kenya"
+    duration: "Jan 2024 - Present"
+    bullet_points:
+      - "Developed internal tools using Python and Django."
+      - "Reduced processing time by 20% through API optimization."
+
+projects:
+  - name: "Automated Job App"
+    role: "Creator"
+    bullet_points:
+      - "Built an automated AI agent to render CVs to PDF."
+
+certifications:
+  - name: "AWS Certified Developer"
+    issuer: "Amazon Web Services"
+    type: "Certificate"
+    link: "https://aws.amazon.com/certification/"

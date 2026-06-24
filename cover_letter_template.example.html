@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>[Your Name] - Cover Letter</title>
+    <style>
+        /* ── Reset & Page ─────────────────────────────────── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 11pt;
+            color: #1a1a1a;
+            line-height: 1.55;
+            background: #fff;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 1in;
+        }
+
+        /* ── Name / Header ────────────────────────────────── */
+        .cv-name {
+            font-size: 38pt;
+            font-weight: 300;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            text-align: center;
+            color: #0d0d0d;
+            line-height: 1.1;
+            margin-bottom: 6px;
+        }
+
+        /* Thin rule under name */
+        .name-rule {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin: 10px 0 14px;
+        }
+        .name-rule::before,
+        .name-rule::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: #0d0d0d;
+        }
+        .name-rule-inner {
+            font-size: 8.5pt;
+            font-weight: bold;
+            letter-spacing: 0.35em;
+            text-transform: uppercase;
+            color: #0d0d0d;
+            white-space: nowrap;
+        }
+
+        /* Contact line */
+        .contact-info {
+            text-align: center;
+            font-size: 9.5pt;
+            font-weight: normal;
+            letter-spacing: 0.05em;
+            color: #333;
+            line-height: 1.9;
+            margin-bottom: 44px;
+        }
+        .contact-info a {
+            color: #333;
+            text-decoration: none;
+        }
+        .contact-info .sep {
+            margin: 0 8px;
+            color: #999;
+        }
+
+        /* ── Letter Meta (date + recipient) ──────────────── */
+        .letter-meta {
+            font-size: 11pt;
+            line-height: 1.7;
+            color: #2a2a2a;
+            margin-bottom: 24px;
+        }
+
+        /* ── Subject Line ─────────────────────────────────── */
+        .subject-line {
+            font-size: 10pt;
+            font-weight: bold;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #0d0d0d;
+            padding-bottom: 5px;
+            border-bottom: 1.5px solid #0d0d0d;
+            margin-bottom: 24px;
+        }
+
+        /* ── Body Paragraphs ──────────────────────────────── */
+        p {
+            font-size: 11.5pt;
+            color: #2a2a2a;
+            line-height: 1.65;
+            text-align: justify;
+            margin-bottom: 16px;
+            margin-top: 0;
+        }
+
+        /* ── Sign-off ─────────────────────────────────────── */
+        .sign-off {
+            margin-top: 32px;
+        }
+        .sign-off p {
+            margin-bottom: 0;
+        }
+        .signature-name {
+            font-size: 16pt;
+            font-weight: bold;
+            letter-spacing: 0.06em;
+            color: #0d0d0d;
+            margin-top: 36px;
+        }
+
+        /* ── Print ────────────────────────────────────────── */
+        @media print {
+            body {
+                padding: 0; /* Remove body padding so it doesn't double up */
+                max-width: 100%;
+            }
+            @page {
+                margin: 1in; /* Forces the browser engine to create a true 1-inch physical margin */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ── NAME ─────────────────────────────────────────── -->
+    <h1 class="cv-name">[Your Name]</h1>
+
+    <div class="name-rule">
+        <div class="name-rule-inner">[Your Profession / Title]</div>
+    </div>
+
+    <div class="contact-info">
+        [Your City, Country]
+        <span class="sep">·</span>
+        [Your Phone Number]
+        <span class="sep">·</span>
+        <a href="mailto:[Your Email]">[Your Email]</a>
+        <br>
+        <a href="https://www.linkedin.com/in/[Your LinkedIn]/">[Your LinkedIn]</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/[Your GitHub]/">[Your GitHub]</a>
+    </div>
+
+    <!-- ── DATE & RECIPIENT ──────────────────────────────── -->
+    <div class="letter-meta">
+        {{ current_date }}<br><br>
+        Hiring Manager<br>
+        {{ target_company }}<br>
+        {{ target_location }}
+    </div>
+
+    <!-- ── SUBJECT LINE ──────────────────────────────────── -->
+    <div class="subject-line">
+        RE: {{ application_reference_subject }}
+    </div>
+
+    <!-- ── SALUTATION & BODY ─────────────────────────────── -->
+    <p>Dear Hiring Manager,</p>
+
+    {% for paragraph in cover_letter_paragraphs %}
+    <p>{{ paragraph }}</p>
+    {% endfor %}
+
+    <!-- ── SIGN-OFF ──────────────────────────────────────── -->
+    <div class="sign-off">
+        <p>Yours Sincerely,</p>
+        <p>[Your Name]</p>
+    </div>
+
+</body>
+</html>
