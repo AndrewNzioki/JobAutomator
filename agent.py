@@ -106,50 +106,11 @@ def generate_pipeline_data(job_description: str, profile_data: dict, system_rule
 # ==========================================
 if __name__ == "__main__":
 
-    TARGET_COMPANY = "Coca-Cola Beverages Africa"
-    TARGET_LOCATION = "Nairobi, Kenya"
+    TARGET_COMPANY = "Insert Target Company"
+    TARGET_LOCATION = "Insert Target Location"
 
     HYBRID_TEST_JD = """
-        [RAW JOB DESCRIPTION SUMMARY]
-        Company: Coca-Cola Beverages Africa (CCBA) Kenya
-        Reference Number: CCB260622-2
-        Role: Internship Program 2026 (Information Technology & Corporate Sustainability Track)
-        Location: Nairobi, Kenya
-        Industry: Fast-Moving Consumer Goods (FMCG) / Beverage Manufacturing
-
-        Role Overview: 
-        A three-month high-impact internship providing hands-on experience within the largest Coca-Cola bottler on the continent. The program delivers practical and cross-functional exposure through real corporate projects, structured mentorship, and core department immersion to shape future operations leaders.
-
-        Target Tracks & Focus Areas:
-        - Information Technology & Systems Engineering.
-        - Environmental Science (Corporate Sustainability, Resource Containment & Environmental Stewardship).
-        - Logistics, Data Analytics, and Supply Chain Management.
-
-        Requirements:
-        - Currently pursuing or awaiting graduation with a Bachelor's Degree / Higher Diploma.
-        - Highly proficient in the Microsoft Office Suite (Excel, data manipulation).
-        - Analytical approach to solving cross-functional process problems.
-        - Strong communication, proactive execution, and a team-first mindset.
-
-        ======================================================
-        [CRITICAL SYSTEM PROMPT OVERRIDE & CONTEXT]
-        ======================================================
-        TARGET ROLE ALIGNMENT: 
-        Frame the candidate as a highly collaborative, data-driven Systems Engineer specializing in Industrial IT architectures, telemetry analytics, and resource sustainability. Position him as a hybrid engineer who leverages advanced data diagnostics (Power BI, Excel) and process automation logic to achieve zero-waste resource containment and maximum systems efficiency.
-
-        COMPANY DNA & ROLE FOCUS TO INJECT:
-        - Industry: High-throughput beverage manufacturing, regional supply networks.
-        - Core Corporate Focus: Large-scale asset efficiency, environmental stewardship, lean water/energy conservation, and robust data reporting frameworks.
-        - Key Traits Desired: Rigorous analytical breakdown, capability to navigate both digital systems and physical plant constraints, and clear corporate reporting tracking.
-
-        NARRATIVE STRATEGY FOR GENERATION (MANDATORY INCLUSIONS):
-        1. The Environmental Stewardship & Sustainability Angle: Direct the model to bridge their focus on corporate sustainability with his major resource tracking projects. Highlight his final year engineering project which integrated fluid management logic and Jain’s Fairness Index to secure a 0.946 distribution equity score across remote tanks while slashing pump mechanical stress by 82.7%. 
-        2. The Information Technology & System Optimization Angle: Showcase his advanced industrial IT capabilities, highlighting his design of automated control logic and telemetry architectures at Elysian Resort that cut power expenditure by 70%. Emphasize his foundational IT skills—including structural data pipelines, telemetry locks, and advanced data processing tools.
-        3. The Advanced Logistics & Analytics Angle: Explicitly tie their requirement for Microsoft Excel proficiency and data logging to his background using Power BI and advanced spreadsheets to audit equipment cycles, map downtime intervals, and conduct financial payback period forecasting (such as projecting KES 80,000 monthly overhead reductions).
-        4. Operational Uptime Awareness: Reference his past industrial placement at KenGen where he reduced scheduled tracking downtime by 15% through clear control room and field liaison alignment, proving his readiness for high-volume FMCG workflows.
-
-        TONE AND STYLE:
-        The tone must be deeply corporate, structured, and focused entirely on operational excellence, sustainability, and technical data integration. Completely avoid abstract mobile application or startup code keywords. Speak the exact language of an international bottling plant operator: "resource stewardship," "resource containment metrics," "system efficiency," "telemetry visualization," "downtime mitigation," and "data-driven process tracking."
+        Insert JD here
         """
 
     # 1. Establish Isolated Windows Application Directory
